@@ -6,7 +6,6 @@ const NAV_ITEMS = [
   { id: 'qr', icon: '▦', label: 'QR Scanner' },
   { id: 'msg', icon: '💬', label: 'Message Analyzer' },
   { id: 'shot', icon: '🖼️', label: 'Screenshot Scanner' },
-  { id: 'ai', icon: '🤖', label: 'AI Assistant' },
 ];
 
 export default function Sidebar({ active, onChange }) {

@@ -59,16 +59,6 @@ ul.reasons{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--text-dim
 .activity{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--border);font-size:13px;}
 .activity:last-child{border-bottom:none;}
 
-.chat-box{height:380px;overflow-y:auto;background:var(--bg2);border-radius:12px;padding:16px;margin-bottom:12px;display:flex;flex-direction:column;gap:10px;}
-.msg{max-width:80%;padding:10px 14px;border-radius:12px;font-size:13px;line-height:1.5;white-space:pre-wrap;}
-.msg.bot{background:var(--card2);align-self:flex-start;}
-.msg.user{background:var(--grad);align-self:flex-end;color:#fff;}
-.msg.typing{color:var(--text-dim);font-style:italic;}
-.chat-input{display:flex;gap:8px;}
-.chat-input input{flex:1;}
-.chat-input button{background:var(--grad);border:none;color:#fff;border-radius:10px;padding:0 20px;cursor:pointer;font-weight:600;}
-.chat-input button:disabled{opacity:.5;cursor:not-allowed;}
-
 .notice{font-size:12px;padding:10px 14px;border-radius:10px;margin-bottom:12px;}
 .notice.warn{background:rgba(255,176,32,.1);border:1px solid rgba(255,176,32,.4);color:var(--warn);}
 

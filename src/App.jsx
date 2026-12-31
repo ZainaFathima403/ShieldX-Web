@@ -5,7 +5,6 @@ import UrlScanner from './components/UrlScanner.jsx';
 import QrScanner from './components/QrScanner.jsx';
 import MessageAnalyzer from './components/MessageAnalyzer.jsx';
 import ScreenshotScanner from './components/ScreenshotScanner.jsx';
-import AiAssistant from './components/AiAssistant.jsx';
 
 export default function App() {
   const [tab, setTab] = useState('dashboard');
@@ -51,7 +50,6 @@ export default function App() {
         {tab === 'qr' && <QrScanner onScan={recordScan} />}
         {tab === 'msg' && <MessageAnalyzer onScan={recordScan} />}
         {tab === 'shot' && <ScreenshotScanner onScan={recordScan} />}
-        {tab === 'ai' && <AiAssistant />}
       </div>
     </div>
   );
